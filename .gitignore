@@ -1,0 +1,13 @@
+# Only the research materials listed below are shared.
+*
+!/.gitignore
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/renv.lock
+
+/Analysis/
+
+!/Presentation/
+!/Presentation/ABAI 2023/
+!/Presentation/ABAI 2023/Poster.pptx
